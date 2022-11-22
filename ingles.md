@@ -1,0 +1,8 @@
+http://www.cvfrre.com.ar/pluginfile.php/89159/mod_resource/content/2/Pasiva%20Voz%20.pdf
+http://www.cvfrre.com.ar/pluginfile.php/90372/mod_resource/content/2/Oraciones%20condicionales.pdf
+
+http://www.cvfrre.com.ar/pluginfile.php/90513/mod_resource/content/1/Conectores%20de%20ideas.pdf
+http://www.cvfrre.com.ar/mod/resource/view.php?id=49366
+
+http://www.cvfrre.com.ar/pluginfile.php/89635/mod_resource/content/1/Afijos.pdf
+http://www.cvfrre.com.ar/mod/page/view.php?id=18282
